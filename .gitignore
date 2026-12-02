@@ -1,0 +1,14 @@
+# build output
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+.vs/
+Debug/
+Release/
+x64/
+
+# local upload helper
+upload_to_github.bat
+push_result.txt
